@@ -134,4 +134,4 @@ grep aapt2FromMavenOverride "$HOME/.gradle/gradle.properties"
 
 ## Licencia
 
-No se incluye un archivo de licencia en este repositorio. Añade una licencia si planeas distribuir o reutilizar el proyecto públicamente.
+- 
